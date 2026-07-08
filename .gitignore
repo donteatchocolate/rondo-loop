@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+dist/
+release/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables (preventive)
+.env
+.env.*
+!.env.example
+
+# IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+
+# Runtime data (SQLite DB is in app.getPath('userData'), not in repo)
+*.db
+*.sqlite
+*.sqlite-journal
+
+# CodePilot uploads (internal tool, not for public repo)
+.codepilot-uploads/
+
+# Agent workspace (runtime session files, not for version control)
+workspace/
+
+# Internal test documents
+手工测试用例.md
+
+# TypeScript build info
+*.tsbuildinfo
